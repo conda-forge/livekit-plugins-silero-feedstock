@@ -26,7 +26,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - livekit-agents >=1.8.13
+    - livekit-agents >=1.9.2
     - onnxruntime >=1.18
     - numpy >=1.26
 tests:
