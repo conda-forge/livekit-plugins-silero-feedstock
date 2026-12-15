@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.2"
+  version: "1.9.3"
 
 package:
   name: livekit-plugins-silero
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/livekit-plugins-silero/livekit_plugins_silero-${{ version }}.tar.gz
-    sha256: 8a398a1c0f6bfb41a813de62f57f4e7292990e31af1f14e41a52e3602e5ffa9e
+    sha256: 2587d5adef02ab34860282ace9f23103144ea6c3da46afcd069c1c64476b0a1a
   - url: https://raw.githubusercontent.com/livekit/agents/refs/tags/livekit-agents%40${{ version }}/LICENSE
     sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     file_name: LICENSE
